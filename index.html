@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placar de Vôlei</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="scoreboard">
+        <div class="score-box">
+            <span id="score-left">0</span>
+        </div>
+        <div class="separator">X</div>
+        <div class="score-box">
+            <span id="score-right">0</span>
+        </div>
+    </header>
+
+    <main id="game-area">
+        <section id="left-side" class="touch-zone">
+            <input type="text" id="name-left" class="team-input" value="TIME A">
+            
+            <p class="instruction">Clique na cor para pontuar</p>
+            <button class="btn-minus" id="btn-minus-left">-1</button>
+        </section>
+
+        <section id="right-side" class="touch-zone">
+            <input type="text" id="name-right" class="team-input" value="TIME B">
+
+            <p class="instruction">Clique na cor para pontuar</p>
+            <button class="btn-minus" id="btn-minus-right">-1</button>
+        </section>
+    </main>
+
+    <div id="winner-modal" class="hidden">
+        <div class="modal-content">
+            <h1 id="winner-message">Vencedor!</h1>
+            <button id="restart-btn">Novo Jogo</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
